@@ -17,4 +17,4 @@
    * 0x10 --- Capture hardware was enabled
    * 0x20 --- Capture hardware was disabled
  * Size --- 16-bit LSB-first length of the data
- * Timestamp --- 24-bit LSB-first timestamp of the capture
+ * Timestamp --- 24-bit LSB-first timestamp of the capture (in units of FPGA cycles)
