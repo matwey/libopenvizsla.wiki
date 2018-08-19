@@ -17,3 +17,8 @@ TimeLo
 |  0xA0  |      Flags      |       Size      |         Timestamp        |
 +--------+-----------------+-----------------+--------------------------+
 ```
+
+ * 0xA0 -- magic header
+ * Flags -- 16-bit bitset
+ * Size -- 16-bit MSB-first length of the data
+ * Timestamp -- 24-bit MSB-first timestamp of the capture
