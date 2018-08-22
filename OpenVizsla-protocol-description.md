@@ -18,3 +18,4 @@
    * 0x20 --- Capture hardware was disabled
  * Size --- 16-bit LSB-first length of the data (Zero size is allowed)
  * Timestamp --- 24-bit LSB-first timestamp of the capture in units of FPGA cycles. FPGA is running at 60MHz wrapping the field every 0.27 second
+ * Data --- https://www.beyondlogic.org/usbnutshell/usb3.shtml
