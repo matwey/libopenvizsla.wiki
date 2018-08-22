@@ -16,5 +16,5 @@
    * 0x08 --- Clipped due to packet length (>800 bytes)
    * 0x10 --- Capture hardware was enabled
    * 0x20 --- Capture hardware was disabled
- * Size --- 16-bit LSB-first length of the data
+ * Size --- 16-bit LSB-first length of the data (Zero size is allowed)
  * Timestamp --- 24-bit LSB-first timestamp of the capture in units of FPGA cycles. FPGA is running at 60MHz wrapping the field every 0.27 second
